@@ -2549,7 +2549,7 @@ window.StudyApp.Generators = window.StudyApp.Generators || {};
             `Step 3: 연립해 풀면 작년 남학생 $x = ${lastB}$명입니다.`,
             `Step 4: 올해 남학생 수는 $${lastB} + ${lastB} \\times \\frac{${pB}}{100} = ${thisB}$명입니다.`
           ],
-          mistakeTip: '작년 남학생 수(${lastB}명)를 구해놓고 그대로 답으로 적는 실수가 1위예요! 문제에서 "올해"를 묻는지 꼭 확인하세요.'
+          mistakeTip: `작년 남학생 수(${lastB}명)를 구해놓고 그대로 답으로 적는 실수가 1위예요! 문제에서 "올해"를 묻는지 꼭 확인하세요.`
         }
       };
     },
@@ -2572,7 +2572,7 @@ window.StudyApp.Generators = window.StudyApp.Generators || {};
           answerDisplay: `${ans}`,
           unitHint: '정수 입력',
           explanation: {
-            concept: '$f(x)$는 "$x$라는 숫자를 넣었을 때 튀어나오는 결과값"이에요. $f(${xVal})$은 식의 $x$ 자리에 $${xVal}$을 그대로 대입하면 끝!',
+            concept: `$f(x)$는 "$x$라는 숫자를 넣었을 때 튀어나오는 결과값"이에요. $f(${xVal})$은 식의 $x$ 자리에 $${xVal}$을 그대로 대입하면 끝!`,
             steps: [
               `Step 1: $x = ${xVal}$을 대입: $f(${xVal}) = ${a} \\times (${xVal}) ${U.formatSigned(b)}$`,
               `Step 2: 계산하면 $${a * xVal} ${U.formatSigned(b)} = ${ans}$입니다.`
@@ -2624,13 +2624,13 @@ window.StudyApp.Generators = window.StudyApp.Generators || {};
         answerDisplay: `${fp} ($a=${a}$)`,
         unitHint: '정수 입력',
         explanation: {
-          concept: '먼저 주어진 힌트 $f(${k}) = ${fk}$를 대입해 모르는 숫자 $a$를 구한 뒤, 완성된 식에 $${p}$를 넣습니다.',
+          concept: `먼저 주어진 힌트 $f(${k}) = ${fk}$를 대입해 모르는 숫자 $a$를 구한 뒤, 완성된 식에 $${p}$를 넣습니다.`,
           steps: [
             `Step 1: $f(${k}) = ${k}a ${U.formatSigned(b)} = ${fk} \\Rightarrow ${k}a = ${fk - b} \\Rightarrow a = ${a}$`,
             `Step 2: 따라서 $f(x) = ${a}x ${U.formatSigned(b)}$ 입니다.`,
             `Step 3: $f(${p}) = ${a} \\times (${p}) ${U.formatSigned(b)} = ${fp}$입니다.`
           ],
-          mistakeTip: '$a$만 구하고 멈추지 말고, 문제에서 최종적으로 묻는 $f(${p})$까지 계산하세요!'
+          mistakeTip: `$a$만 구하고 멈추지 말고, 문제에서 최종적으로 묻는 $f(${p})$까지 계산하세요!`
         }
       };
     },
@@ -2778,7 +2778,7 @@ window.StudyApp.Generators = window.StudyApp.Generators || {};
               `Step 2: 점 $(${px}, ${py})$를 대입: $${py} = ${a}(${px}) + b = ${a * px} + b$`,
               `Step 3: $b = ${py} - (${a * px}) = ${b}$이므로 식은 ${eqTex}입니다.`
             ],
-            mistakeTip: '지나는 점의 $y$좌표(${py})를 바로 $y$절편이라고 착각하지 말고 꼭 대입해서 구하세요!'
+            mistakeTip: `지나는 점의 $y$좌표(${py})를 바로 $y$절편이라고 착각하지 말고 꼭 대입해서 구하세요!`
           }
         };
       }
@@ -3493,7 +3493,7 @@ window.StudyApp.Generators = window.StudyApp.Generators || {};
               `Step 2: 비례식 세우기: $${rm * rm} : ${rn * rn} = ${sSmall} : B$`,
               `Step 3: $B = ${sBig}\\text{cm}^2$입니다.`
             ],
-            mistakeTip: '닮음비(${rm}:${rn})를 그대로 비례식에 넣는 실수가 매우 잦으니 꼭 제곱하세요!'
+            mistakeTip: `닮음비(${rm}:${rn})를 그대로 비례식에 넣는 실수가 매우 잦으니 꼭 제곱하세요!`
           }
         };
       }
@@ -3744,7 +3744,7 @@ window.StudyApp.Generators = window.StudyApp.Generators || {};
           answerDisplay: `$${U.formatFracTex(rn, rd)}$`,
           unitHint: '기약분수 a/b 형태',
           explanation: {
-            concept: '전체 경우의 수(${n}) 분의 조건을 만족하는 ${d}의 배수 개수를 구해 약분합니다.',
+            concept: `전체 경우의 수(${n}) 분의 조건을 만족하는 ${d}의 배수 개수를 구해 약분합니다.`,
             steps: [
               `Step 1: 1부터 ${n}까지 ${d}의 배수는 $${n} \\div ${d} = ${cnt}$개입니다.`,
               `Step 2: 확률 = $\\frac{${cnt}}{${n}} = ${U.formatFracTex(rn, rd)}$`
@@ -3772,13 +3772,13 @@ window.StudyApp.Generators = window.StudyApp.Generators || {};
         answerDisplay: `$${U.formatFracTex(rn, rd)}$`,
         unitHint: '기약분수 a/b 형태',
         explanation: {
-          concept: '주사위 두 개를 던질 때 전체 경우의 수는 $6 \\times 6 = 36$가지입니다. 합이 ${target} 이상인 경우를 합별로 나눠 세세요!',
+          concept: `주사위 두 개를 던질 때 전체 경우의 수는 $6 \\times 6 = 36$가지입니다. 합이 ${target} 이상인 경우를 합별로 나눠 세세요!`,
           steps: [
             `Step 1: 전체 경우의 수 = $6 \\times 6 = 36$`,
             `Step 2: 합이 ${target} 이상인 순서쌍의 개수는 총 ${cnt}가지입니다.`,
             `Step 3: 확률 = $\\frac{${cnt}}{36} = ${U.formatFracTex(rn, rd)}$`
           ],
-          mistakeTip: '"이상"에는 ${target} 자신도 포함된다는 점, 그리고 $(3,6)$과 $(6,3)$을 따로 세야 함을 잊지 마세요!'
+          mistakeTip: `"이상"에는 ${target} 자신도 포함된다는 점, 그리고 $(3,6)$과 $(6,3)$을 따로 세야 함을 잊지 마세요!`
         }
       };
     },
@@ -4001,7 +4001,7 @@ window.StudyApp.Generators = window.StudyApp.Generators || {};
         answerDisplay: sc.state,
         unitHint: '고체, 액체, 기체 중 하나 입력',
         explanation: {
-          concept: '온도 수직선에 **[고체] — (녹는점) — [액체] — (끓는점) — [기체]** 를 그려 놓고 현재 온도(${temp}℃)가 어디에 떨어지는지 보면 100% 맞혀요!',
+          concept: `온도 수직선에 **[고체] — (녹는점) — [액체] — (끓는점) — [기체]** 를 그려 놓고 현재 온도(${temp}℃)가 어디에 떨어지는지 보면 100% 맞혀요!`,
           steps: [
             `Step 1: ${sc.name}의 녹는점은 ${sc.mp}℃, 끓는점은 ${sc.bp}℃입니다.`,
             `Step 2: 현재 온도 ${temp}℃는 ${sc.state === '고체' ? `녹는점(${sc.mp}℃)보다 낮으므로` : sc.state === '액체' ? `녹는점(${sc.mp}℃)과 끓는점(${sc.bp}℃) 사이이므로` : `끓는점(${sc.bp}℃)보다 높으므로`} **${sc.state}** 상태입니다.`
@@ -4055,7 +4055,7 @@ window.StudyApp.Generators = window.StudyApp.Generators || {};
               `Step 1: 돌멩이의 부피 = $${v1} - ${v0} = ${dv}\\text{cm}^3$`,
               `Step 2: 밀도 = $\\frac{\\text{질량}}{\\text{부피}} = \\frac{${mass}}{${dv}} = ${density}\\text{g/cm}^3$`
             ],
-            mistakeTip: '나중 눈금(${v1})을 그대로 부피로 쓰면 틀려요! 반드시 처음 물의 부피(${v0})를 빼세요.'
+            mistakeTip: `나중 눈금(${v1})을 그대로 부피로 쓰면 틀려요! 반드시 처음 물의 부피(${v0})를 빼세요.`
           }
         };
       }
@@ -4124,7 +4124,7 @@ window.StudyApp.Generators = window.StudyApp.Generators || {};
           answerDisplay: `${ans}g`,
           unitHint: '숫자만 입력',
           explanation: {
-            concept: '**용해도**는 항상 **물 100g**에 최대로 녹을 수 있는 용질의 g 수예요! 물의 양이 ${water === 50 ? '절반(50g)' : '2배(200g)'}이면 녹는 양도 똑같이 ${water === 50 ? '절반' : '2배'}가 됩니다.',
+            concept: `**용해도**는 항상 **물 100g**에 최대로 녹을 수 있는 용질의 g 수예요! 물의 양이 ${water === 50 ? '절반(50g)' : '2배(200g)'}이면 녹는 양도 똑같이 ${water === 50 ? '절반' : '2배'}가 됩니다.`,
             steps: [
               `Step 1: 물 100g에 최대 ${sol}g 녹습니다.`,
               `Step 2: 비례식 $100 : ${sol} = ${water} : x \\Rightarrow x = ${ans}\\text{g}$`
@@ -4177,7 +4177,7 @@ window.StudyApp.Generators = window.StudyApp.Generators || {};
             `Step 2: 20℃ 물 50g에는 최대 $${s20} \\div 2 = ${maxAt20}\\text{g}$만 녹을 수 있습니다.`,
             `Step 3: 석출량 = (실제 녹아 있던 양 ${dissolved}g) - (20℃ 최대 용해량 ${maxAt20}g) = **${precip}g**`
           ],
-          mistakeTip: '60℃에서 포화 상태가 아니라 ${dissolved}g만 넣었으므로, 60℃ 최대치(${s60 / 2}g)가 아닌 실제 넣은 양(${dissolved}g)에서 빼야 해요!'
+          mistakeTip: `60℃에서 포화 상태가 아니라 ${dissolved}g만 넣었으므로, 60℃ 최대치(${s60 / 2}g)가 아닌 실제 넣은 양(${dissolved}g)에서 빼야 해요!`
         }
       };
     },
@@ -4561,7 +4561,7 @@ window.StudyApp.Generators = window.StudyApp.Generators || {};
               `Step 2: 반사각 = 입사각 = $${incident}^{\\circ}$`,
               `Step 3: 입사광선과 반사광선 사이의 각 = $${incident} + ${incident} = ${total}^{\\circ}$`
             ],
-            mistakeTip: '거울면과 이루는 각(${surface}°)을 바로 입사각이라고 착각하는 실수가 1위예요!'
+            mistakeTip: `거울면과 이루는 각(${surface}°)을 바로 입사각이라고 착각하는 실수가 1위예요!`
           }
         };
       }
@@ -5609,12 +5609,12 @@ window.StudyApp.Generators = window.StudyApp.Generators || {};
           answerDisplay: `${r} Ω`,
           unitHint: '숫자만 입력',
           explanation: {
-            concept: 'mA(밀리암페어)를 A(암페어)로 변환하는 것이 핵심! **$1\\text{A} = 1000\\text{mA}$**이므로 1000으로 나누어 ${ma / 1000}A로 바꿉니다.',
+            concept: `mA(밀리암페어)를 A(암페어)로 변환하는 것이 핵심! **$1\\text{A} = 1000\\text{mA}$**이므로 1000으로 나누어 ${ma / 1000}A로 바꿉니다.`,
             steps: [
               `Step 1: 전류 단위 변환: $${ma}\\text{mA} = ${ma / 1000}\\text{A}$`,
               `Step 2: 옴의 법칙 $R = \\frac{V}{I} = \\frac{${v}}{${ma / 1000}} = ${r}\\,\\Omega$`
             ],
-            mistakeTip: '${ma}mA를 그대로 나누어 소수점이 1000배 틀리는 실수를 꼭 주의하세요!'
+            mistakeTip: `${ma}mA를 그대로 나누어 소수점이 1000배 틀리는 실수를 꼭 주의하세요!`
           }
         };
       }
@@ -5686,7 +5686,7 @@ window.StudyApp.Generators = window.StudyApp.Generators || {};
           answerDisplay: `${iTot} A ($I_1=${i1}\\text{A}, I_2=${i2}\\text{A}$)`,
           unitHint: '숫자만 입력',
           explanation: {
-            concept: '**병렬 연결** 핵심! ① 두 저항에 걸리는 **전압이 모두 전원 전압(${v}V)과 똑같다!** ② 각 길의 전류를 따로 구해서 더하면 전체 전류 끝($I = I_1 + I_2$)!',
+            concept: `**병렬 연결** 핵심! ① 두 저항에 걸리는 **전압이 모두 전원 전압(${v}V)과 똑같다!** ② 각 길의 전류를 따로 구해서 더하면 전체 전류 끝($I = I_1 + I_2$)!`,
             steps: [
               `Step 1: 위쪽 저항(${r1}Ω)에 흐르는 전류 $I_1 = \\frac{${v}}{${r1}} = ${i1}\\text{ A}$`,
               `Step 2: 아래쪽 저항(${r2}Ω)에 흐르는 전류 $I_2 = \\frac{${v}}{${r2}} = ${i2}\\text{ A}$`,
